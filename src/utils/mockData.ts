@@ -1,0 +1,48 @@
+import { Capsule } from '../types/capsule';
+
+export const mockCapsules: Capsule[] = [
+  {
+    id: '1',
+    title: 'Letter to My Future Self',
+    description: 'A heartfelt message about my hopes and dreams for the year 2025',
+    fileUrl: 'ipfs://Qm...',
+    recipient: '0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb',
+    unlockDate: '2025-12-31T23:59:59',
+    status: 'locked',
+    createdAt: '2024-01-15T10:30:00',
+    creator: '0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb',
+  },
+  {
+    id: '2',
+    title: 'Wedding Day Memories',
+    description: 'Photos and video from the most beautiful day of our lives',
+    fileUrl: 'ipfs://Qm...',
+    recipient: '0x8ba1f109551bD432803012645Ac136ddd64DBA72',
+    unlockDate: '2026-06-20T00:00:00',
+    status: 'locked',
+    createdAt: '2024-06-20T14:00:00',
+    creator: '0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb',
+  },
+  {
+    id: '3',
+    title: 'First Day of School',
+    description: "Photo of Emma's first day at school - to be opened on her graduation",
+    fileUrl: 'ipfs://Qm...',
+    recipient: '0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb',
+    unlockDate: '2024-10-15T00:00:00',
+    status: 'unlocked',
+    createdAt: '2012-09-01T08:00:00',
+    creator: '0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb',
+  },
+  {
+    id: '4',
+    title: 'Time Capsule 2020',
+    description: 'A collection of memories, lessons, and reflections from an unprecedented year',
+    fileUrl: 'ipfs://Qm...',
+    recipient: '0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb',
+    unlockDate: '2024-05-01T00:00:00',
+    status: 'unlocked',
+    createdAt: '2020-12-31T23:59:00',
+    creator: '0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb',
+  },
+];
